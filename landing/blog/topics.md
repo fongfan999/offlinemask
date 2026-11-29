@@ -23,7 +23,7 @@ Real questions people search, in the order they will be written. `[ ]` to write,
 - [x] Làm sao biết một ứng dụng có thật sự chạy offline, không gửi dữ liệu đi? — `lam-sao-biet-ung-dung-that-su-chay-offline`
 - [x] Dán bảng lương vào AI để làm báo cáo: rủi ro và cách làm an toàn — `dan-bang-luong-vao-ai-lam-bao-cao-an-toan`
 - [x] Luật sư, công chứng viên dùng AI thế nào mà vẫn giữ bí mật cho thân chủ? — `luat-su-cong-chung-vien-dung-ai-giu-bi-mat`
-- [ ] Shop online dùng AI trả lời tin nhắn khách: đừng dán những gì?
+- [x] Shop online dùng AI trả lời tin nhắn khách: đừng dán những gì? — `shop-online-dung-ai-tra-loi-tin-nhan-khach`
 - [ ] Gemini có đọc được Gmail và Google Drive của tôi không?
 - [ ] Cách viết câu lệnh (prompt) cho AI khi đã thay tên bằng mã
 - [ ] Ẩn số CCCD, số tài khoản trong văn bản: làm thủ công hay dùng công cụ?
