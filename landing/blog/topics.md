@@ -24,7 +24,7 @@ Real questions people search, in the order they will be written. `[ ]` to write,
 - [x] Dán bảng lương vào AI để làm báo cáo: rủi ro và cách làm an toàn — `dan-bang-luong-vao-ai-lam-bao-cao-an-toan`
 - [x] Luật sư, công chứng viên dùng AI thế nào mà vẫn giữ bí mật cho thân chủ? — `luat-su-cong-chung-vien-dung-ai-giu-bi-mat`
 - [x] Shop online dùng AI trả lời tin nhắn khách: đừng dán những gì? — `shop-online-dung-ai-tra-loi-tin-nhan-khach`
-- [ ] Gemini có đọc được Gmail và Google Drive của tôi không?
+- [x] Gemini có đọc được Gmail và Google Drive của tôi không? — `gemini-co-doc-duoc-gmail-va-google-drive-khong`
 - [ ] Cách viết câu lệnh (prompt) cho AI khi đã thay tên bằng mã
 - [ ] Ẩn số CCCD, số tài khoản trong văn bản: làm thủ công hay dùng công cụ?
 - [ ] Nhân viên ngân hàng, bảo hiểm dùng AI được không?
