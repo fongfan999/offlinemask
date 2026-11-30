@@ -2,7 +2,8 @@
 title: Chế độ trò chuyện tạm thời của ChatGPT có thật sự không lưu lại?
 description: Trò chuyện tạm thời không vào lịch sử, không tạo ký ức, không dùng để huấn luyện, nhưng OpenAI vẫn có thể giữ một bản sao tới 30 ngày trên máy chủ.
 date: 2026-11-13
-checked: 2026-11-13
+updated: 2026-11-30
+checked: 2026-11-30
 ---
 
 Không hẳn. Trò chuyện tạm thời (Temporary Chat) của ChatGPT **không hiện trong lịch sử, không tạo hay cập nhật ký ức (Memory) và không được dùng để huấn luyện mô hình** khi nó vẫn là tạm thời. Nhưng theo [trang trợ giúp của OpenAI](https://help.openai.com/en/articles/8914046), OpenAI vẫn có thể giữ một bản sao tới 30 ngày vì lý do an toàn. Nghĩa là nó "không lưu" với bạn và với người mượn máy, chứ không phải "không lưu" ở máy chủ. Bài này giải thích từng điểm, so sánh với chế độ tương tự của Claude và Gemini, và chỉ cách dùng cho đúng.
@@ -29,7 +30,7 @@ Bạn có thể lưu một cuộc trò chuyện tạm thời vào lịch sử n�
 
 ### Bản "có cá nhân hóa"
 
-Trước tin nhắn đầu tiên, ChatGPT cho bạn chọn trò chuyện tạm thời có cá nhân hóa (personalized) hay không. Bản có cá nhân hóa **đọc được ký ức và hướng dẫn tùy chỉnh (custom instructions)** bạn đã lưu, chỉ là không ghi thêm. Lựa chọn này không đổi được sau khi đã bắt đầu. Nếu bạn muốn một cuộc trò chuyện "sạch", không dựa vào gì của tài khoản, hãy chọn bản không cá nhân hóa.
+Trước tin nhắn đầu tiên, ChatGPT cho bạn chọn trò chuyện tạm thời có cá nhân hóa (personalized) hay không. Bản có cá nhân hóa **đọc được ký ức, hướng dẫn tùy chỉnh (custom instructions) và plugin** bạn đã có, chỉ là không ghi thêm. Lựa chọn này không đổi được sau khi đã bắt đầu. Nếu bạn muốn một cuộc trò chuyện "sạch", không dựa vào gì của tài khoản, hãy chọn bản không cá nhân hóa.
 
 ### Tài khoản công ty
 
@@ -40,7 +41,7 @@ Với khách hàng Enterprise đủ điều kiện, OpenAI cho biết trò chuy�
 Trên trang web ChatGPT, theo hướng dẫn của OpenAI:
 
 1. Mở một cuộc trò chuyện mới.
-2. Bấm nút **Temporary** (Tạm thời) ở góc trên bên phải.
+2. Bấm nút **Temporary** hoặc **Temporary chat** (Tạm thời).
 3. Chọn có cá nhân hóa hay không, rồi gõ câu hỏi.
 
 Trên ứng dụng cho máy Mac, cách bật có thể khác (OpenAI có [hướng dẫn riêng cho ứng dụng macOS](https://help.openai.com/en/articles/9295248)).
@@ -50,7 +51,7 @@ Trên ứng dụng cho máy Mac, cách bật có thể khác (OpenAI có [hướ
 Có, và cũng với cùng một lưu ý: không vào lịch sử không có nghĩa là không lưu ở máy chủ.
 
 - **Claude: Incognito chat.** Mở cuộc trò chuyện mới rồi bấm biểu tượng hình bóng ma ở góc trên bên phải. Theo [trang trợ giúp của Claude](https://support.claude.com/en/articles/12260368), cuộc trò chuyện không vào lịch sử, không vào ký ức, không dùng để huấn luyện, nhưng được giữ 30 ngày theo mặc định (gói Enterprise có thể lâu hơn). Nó không lưu lại được, nên cần gì thì chép ra trước khi đóng. Chế độ này không có trong Projects.
-- **Gemini: Temporary chat.** Trên gemini.google.com, bấm **Temporary chat** cạnh **New chat** ([hướng dẫn của Google](https://support.google.com/gemini/answer/13275745?hl=en)). Theo [thông báo của Google](https://blog.google/products/gemini/temporary-chats-privacy-controls/), cuộc trò chuyện không hiện trong lịch sử và Gemini Apps Activity, không dùng để cá nhân hóa hay huấn luyện, và được giữ tới 72 giờ để trả lời và xử lý phản hồi nếu bạn gửi.
+- **Gemini: Temporary chat.** Trên gemini.google.com, bấm **Temporary chat** cạnh **New chat** ([hướng dẫn của Google](https://support.google.com/gemini/answer/13275745?hl=en)). Cuộc trò chuyện không hiện trong lịch sử và không dùng để cá nhân hóa. Theo [Trung tâm quyền riêng tư của Gemini](https://support.google.com/gemini/answer/13594961?hl=en), trò chuyện tạm thời không dùng để huấn luyện, nhưng được giữ với tài khoản **khoảng hai tháng** để trả lời bạn, xử lý phản hồi nếu bạn gửi và bảo vệ an toàn cho dịch vụ.
 
 ## Một ví dụ: tạm thời vẫn chưa đủ
 
@@ -91,5 +92,5 @@ OfflineMask không kết nối với AI nào và tìm được phần lớn ch�
 - Trò chuyện tạm thời của ChatGPT không vào lịch sử, không tạo ký ức và không dùng để huấn luyện khi còn là tạm thời.
 - OpenAI vẫn có thể giữ một bản sao tới 30 ngày. Bấm lưu thì nó thành cuộc trò chuyện bình thường.
 - Bản có cá nhân hóa vẫn đọc ký ức và hướng dẫn tùy chỉnh của bạn; chọn trước tin nhắn đầu tiên.
-- Claude (Incognito) giữ 30 ngày, Gemini (Temporary chat) giữ tới 72 giờ.
+- Claude (Incognito) giữ 30 ngày, Gemini (Temporary chat) giữ khoảng hai tháng.
 - Chế độ tạm thời giảm dấu vết ở phía bạn. Để máy chủ không thấy thông tin của ai, hãy thay nó bằng mã trước khi dán.

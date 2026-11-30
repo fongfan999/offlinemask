@@ -2,9 +2,11 @@
 title: Cách xóa lịch sử trò chuyện trong ChatGPT, Claude và Gemini
 description: Mỗi AI có nút xóa từng cuộc và xóa tất cả. Cuộc trò chuyện biến mất khỏi tài khoản ngay, nhưng máy chủ còn giữ một thời gian, và có thứ không bị xóa theo.
 date: 2026-11-09
+updated: 2026-11-30
+checked: 2026-11-30
 ---
 
-Cả ba đều cho bạn xóa từng cuộc trò chuyện ngay trong danh sách bên trái: bấm vào dấu ba chấm cạnh cuộc trò chuyện rồi chọn **Delete** (Xóa). Muốn xóa tất cả: với ChatGPT vào **Settings > Data controls > Delete all chats**, với Claude chọn nhiều cuộc trong **Chats and tasks** rồi bấm **Select all**, với Gemini xóa ở trang **Gemini Apps Activity** và chọn **All time**. Cuộc trò chuyện biến mất khỏi tài khoản ngay, nhưng chưa biến mất khỏi máy chủ ngay, và có vài thứ không bị xóa theo.
+Cả ba đều cho bạn xóa từng cuộc trò chuyện ngay trong danh sách bên trái: bấm vào dấu ba chấm cạnh cuộc trò chuyện rồi chọn **Delete** (Xóa). Muốn xóa tất cả: với ChatGPT vào **Settings > Data controls > Delete all**, với Claude chọn nhiều cuộc trong **Chats and tasks** rồi bấm **Select all**, với Gemini xóa ở trang **Gemini History** và chọn **All time**. Cuộc trò chuyện biến mất khỏi tài khoản ngay, nhưng chưa biến mất khỏi máy chủ ngay, và có vài thứ không bị xóa theo.
 
 ## Vì sao nên xóa lịch sử trò chuyện?
 
@@ -20,13 +22,13 @@ Theo [trang trợ giúp của OpenAI về xóa và lưu trữ trò chuyện](htt
 
 1. Mở danh sách trò chuyện (thanh bên trái trên máy tính, menu trên điện thoại).
 2. Bấm vào dấu ba chấm cạnh cuộc trò chuyện cần xóa.
-3. Chọn **Delete** và xác nhận.
+3. Chọn **Delete** và xác nhận. Trên trang web, nếu thấy ô **Also delete files uploaded or created in this chat**, giữ ô này để xóa luôn tệp trong cuộc đó.
 
 ### Xóa tất cả
 
 1. Mở **Settings** (Cài đặt).
 2. Chọn **Data controls**.
-3. Chọn **Delete all chats** và xác nhận.
+3. Chọn **Delete all** (trên iPhone là **Delete all chats**, trên Android là **Clear chat history**) và xác nhận.
 
 ### Lưu trữ (Archive) không phải là xóa
 
@@ -34,9 +36,9 @@ Nút **Archive** chỉ cất cuộc trò chuyện khỏi thanh bên. Nó vẫn n
 
 ### Sau khi xóa thì sao?
 
-Cuộc trò chuyện biến mất khỏi tài khoản ngay, và được lên lịch xóa hẳn khỏi hệ thống của OpenAI trong vòng 30 ngày, trừ khi dữ liệu đã được tách khỏi tài khoản của bạn hoặc OpenAI phải giữ lại vì lý do bảo mật, pháp lý. Tệp bạn lưu riêng trong thư viện tệp cũng không bị xóa theo cuộc trò chuyện; hãy xóa riêng.
+Cuộc trò chuyện biến mất khỏi tài khoản ngay, và được lên lịch xóa hẳn khỏi hệ thống của OpenAI trong vòng 30 ngày, trừ khi dữ liệu đã được tách khỏi tài khoản của bạn hoặc OpenAI phải giữ lại vì lý do bảo mật, pháp lý. Tệp đã nằm trong thư viện tệp (Library) từ cuộc trò chuyện khác không bị xóa theo; hãy xóa riêng ở đó.
 
-Một điểm dễ bỏ sót là **bộ nhớ (Memory)**. Theo [trang trợ giúp về Memory](https://help.openai.com/en/articles/8590148-memory-in-chatgpt), những điều ChatGPT đã "ghi nhớ" được lưu tách khỏi lịch sử trò chuyện. Xóa cuộc trò chuyện không xóa điều đã ghi nhớ từ đó. Muốn xóa hẳn, mở **Settings**, tìm mục **Manage memories** và xóa cả điều đã ghi nhớ đó.
+Một điểm dễ bỏ sót là **bộ nhớ (Memory)**. Theo [trang trợ giúp về Memory](https://help.openai.com/en/articles/8590148-memory-in-chatgpt), những điều ChatGPT đã "ghi nhớ" được lưu tách khỏi lịch sử trò chuyện. Xóa cuộc trò chuyện không hẳn xóa điều đã ghi nhớ từ đó. Muốn xóa hẳn, mở **Settings > Personalization > Memory** và xóa cả điều đã ghi nhớ đó.
 
 ## Xóa lịch sử trong Claude
 
@@ -66,21 +68,21 @@ Theo [trang trợ giúp của Google về quản lý trò chuyện](https://supp
 2. Ở thanh bên, di chuột lên cuộc trò chuyện cần xóa.
 3. Bấm **More** (ba chấm), rồi **Delete**.
 
-Trên điện thoại, xem thẻ Android hoặc iPhone của cùng trang. Xóa ở đây cũng xóa cuộc trò chuyện khỏi Gemini Apps Activity, kể cả nội dung tạo trong đó như tài liệu Canvas.
+Trên điện thoại, xem thẻ Android hoặc iPhone của cùng trang. Xóa ở đây cũng xóa cuộc trò chuyện khỏi lịch sử Gemini (Gemini History), kể cả nội dung tạo trong đó như tài liệu Canvas.
 
 ### Xóa tất cả hoặc theo khoảng thời gian
 
-Theo [trang trợ giúp về Gemini Apps Activity](https://support.google.com/gemini/answer/13278892?hl=en):
+Theo [trang trợ giúp về Gemini History](https://support.google.com/gemini/answer/13278892?hl=en):
 
-1. Mở [myactivity.google.com/product/gemini](https://myactivity.google.com/product/gemini).
-2. Bấm **Delete** phía trên danh sách hoạt động.
+1. Trên gemini.google.com, bấm **Settings** ở dưới cùng > **Gemini History**, hoặc mở thẳng [myactivity.google.com/product/gemini](https://myactivity.google.com/product/gemini).
+2. Bấm **Delete** phía trên danh sách.
 3. Chọn **Last hour**, **Last day**, **All time** hoặc **Custom range**.
 
-Ở cùng trang, bạn có thể đặt tự xóa: mặc định Google xóa hoạt động cũ hơn 18 tháng, bạn đổi được thành 3 hoặc 36 tháng. Nếu tắt **Keep Activity**, các cuộc trò chuyện mới vẫn được giữ với tài khoản tới 72 giờ.
+Ở cùng trang, bạn có thể đặt tự xóa: mặc định Google xóa lịch sử cũ hơn 18 tháng, bạn đổi được thành 3 hoặc 36 tháng, hoặc tắt tự xóa. Nếu tắt **History**, các cuộc trò chuyện mới không hiện trong lịch sử nhưng vẫn được giữ với tài khoản khoảng hai tháng.
 
 ### Điều cần biết với Gemini
 
-[Thông báo quyền riêng tư của Gemini](https://support.google.com/gemini/answer/13594961?hl=en) nói những cuộc trò chuyện đã được người đánh giá của Google đọc **không bị xóa khi bạn xóa hoạt động**, và được giữ tới ba năm. Bạn không biết cuộc nào đã được đọc.
+[Thông báo quyền riêng tư của Gemini](https://support.google.com/gemini/answer/13594961?hl=en) nói những cuộc trò chuyện đã được người đánh giá của Google đọc **không bị xóa khi bạn xóa lịch sử**, và được giữ tới ba năm. Bạn không biết cuộc nào đã được đọc.
 
 Nếu bạn dùng Gemini bằng tài khoản công ty hay trường học, quản trị viên quyết định chuyện lưu, và bạn có thể không tự xóa được.
 
@@ -110,8 +112,8 @@ OfflineMask không kết nối với AI nào và tìm được phần lớn ch�
 
 ## Tóm lại
 
-- **ChatGPT:** ba chấm > **Delete** cho một cuộc; **Settings > Data controls > Delete all chats** cho tất cả. Xóa riêng cả phần **Memory** nếu cần. Archive không phải là xóa.
+- **ChatGPT:** ba chấm > **Delete** cho một cuộc; **Settings > Data controls > Delete all** cho tất cả. Xóa riêng cả phần **Memory** nếu cần. Archive không phải là xóa.
 - **Claude:** ba chấm > **Delete**; xóa nhiều cuộc trong **Chats and tasks** > **Select all**.
-- **Gemini:** **More** > **Delete** cho một cuộc; **myactivity.google.com/product/gemini** > **Delete** > **All time** cho tất cả.
+- **Gemini:** **More** > **Delete** cho một cuộc; **Settings > Gemini History** (hoặc myactivity.google.com/product/gemini) > **Delete** > **All time** cho tất cả.
 - Cuộc trò chuyện biến mất khỏi tài khoản ngay, nhưng ChatGPT và Claude còn giữ trên máy chủ tới 30 ngày; Gemini giữ những cuộc đã được người đọc tới ba năm.
 - Xóa là dọn dẹp sau. Thay thông tin riêng bằng mã trước khi dán thì lịch sử chỉ còn mã.

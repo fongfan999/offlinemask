@@ -2,6 +2,8 @@
 title: Có nên dùng tài khoản ChatGPT cá nhân cho việc công ty không?
 description: Không nên đưa dữ liệu công ty vào tài khoản AI cá nhân. Nếu công ty chưa có gói doanh nghiệp, hãy hỏi quy định, tắt huấn luyện và thay thông tin riêng bằng mã.
 date: 2026-11-08
+updated: 2026-11-30
+checked: 2026-11-30
 ---
 
 Tốt nhất là **không**, với bất kỳ việc nào có thông tin của khách hàng, đồng nghiệp hay số liệu nội bộ. Nếu công ty đã mua gói AI dành cho tổ chức (ChatGPT Business hoặc Enterprise, Claude Team hoặc Enterprise, Gemini trong Google Workspace), hãy dùng tài khoản công ty cấp. Nếu công ty chưa có và vẫn cho phép dùng AI, bạn có thể dùng tài khoản cá nhân, nhưng chỉ sau khi đã hỏi quy định, tắt chế độ dùng dữ liệu để huấn luyện, và thay mọi thông tin nhận ra được một người bằng mã trước khi dán.
@@ -11,8 +13,8 @@ Tốt nhất là **không**, với bất kỳ việc nào có thông tin của k
 Hai loại tài khoản chịu hai bộ điều khoản khác nhau, nhất là về việc dữ liệu có được dùng để cải thiện mô hình hay không.
 
 - **ChatGPT.** Với tài khoản cá nhân, nội dung trò chuyện có thể được dùng để huấn luyện mô hình nếu bạn chưa tắt trong cài đặt. Với các gói Business, Enterprise, Edu và API, OpenAI cho biết họ không dùng dữ liệu để huấn luyện theo mặc định ([Business data privacy](https://openai.com/business-data/)).
-- **Claude.** Theo [thông báo cập nhật điều khoản của Anthropic](https://www.anthropic.com/news/updates-to-our-consumer-terms), người dùng gói Free, Pro và Max được chọn có cho phép dùng dữ liệu để cải thiện Claude hay không. Nếu cho phép, dữ liệu được giữ tới 5 năm; nếu không, giữ 30 ngày. Các gói Team, Enterprise, Education và API không thuộc điều khoản này.
-- **Gemini.** Với tài khoản Google cá nhân, [trang trợ giúp của Google](https://support.google.com/gemini/answer/13594961?hl=en) nói hoạt động của bạn được dùng để cải thiện dịch vụ, kể cả huấn luyện mô hình, một phần cuộc trò chuyện được người thật đọc để đánh giá, và những cuộc đã được đọc có thể được giữ tới ba năm. Chính Google khuyên đừng nhập thông tin bí mật mà bạn không muốn người đánh giá nhìn thấy. Với các phiên bản Google Workspace đủ điều kiện, [Google cho biết](https://knowledge.workspace.google.com/admin/gemini/generative-ai-in-google-workspace-privacy-hub) dữ liệu không được dùng để huấn luyện khi chưa có sự cho phép của khách hàng, và cuộc trò chuyện không do người thật đọc.
+- **Claude.** Theo [thông báo cập nhật điều khoản của Anthropic](https://www.anthropic.com/news/updates-to-our-consumer-terms), người dùng các gói cá nhân như Free, Pro và Max được chọn có cho phép dùng dữ liệu để cải thiện Claude hay không. Nếu cho phép, dữ liệu được giữ tới 5 năm; nếu không, giữ 30 ngày. Các gói Team, Enterprise, Education và API không thuộc điều khoản này.
+- **Gemini.** Với tài khoản Google cá nhân, [trang trợ giúp của Google](https://support.google.com/gemini/answer/13594961?hl=en) nói nội dung trò chuyện được dùng để huấn luyện mô hình AI nếu mục **Chat content** trong Gemini History còn bật, một phần cuộc trò chuyện được người thật đọc để đánh giá, và những cuộc đã được đọc có thể được giữ tới ba năm. Chính Google khuyên đừng nhập thông tin bí mật mà bạn không muốn người đánh giá nhìn thấy. Với các phiên bản Google Workspace đủ điều kiện, [Google cho biết](https://knowledge.workspace.google.com/admin/gemini/generative-ai-in-google-workspace-privacy-hub) dữ liệu không được dùng để huấn luyện khi chưa có sự cho phép của khách hàng, và cuộc trò chuyện không do người thật đọc.
 
 Ngoài chuyện huấn luyện, còn một khác biệt dễ bị bỏ qua: tài khoản công ty do công ty quản lý, còn tài khoản cá nhân là của bạn. Mọi thứ bạn dán vào tài khoản cá nhân nằm trong lịch sử của bạn, trên điện thoại, máy tính ở nhà, ở mọi nơi bạn đăng nhập.
 
@@ -41,7 +43,7 @@ Hỏi quản lý hoặc bộ phận IT: công ty có cho dùng AI không, dùng 
 
 - ChatGPT: **Settings > Data controls**, tắt **Improve the model for everyone**. Chi tiết trong bài [ChatGPT có dùng dữ liệu của tôi để huấn luyện không?](./chatgpt-co-dung-du-lieu-de-huan-luyen-khong).
 - Claude: mở phần Privacy Settings của tài khoản và không cho phép dùng dữ liệu để cải thiện Claude.
-- Gemini: tắt **Keep Activity**. Theo Google, khi tắt, cuộc trò chuyện vẫn được giữ với tài khoản 72 giờ.
+- Gemini: trên gemini.google.com vào **Settings > Gemini History**, tắt mục **Chat content** để Google không dùng nội dung trò chuyện huấn luyện AI, hoặc tắt hẳn **History**. Theo [Google](https://support.google.com/gemini/answer/13594961?hl=en), khi tắt History, cuộc trò chuyện vẫn được giữ với tài khoản khoảng hai tháng.
 
 Tắt huấn luyện không có nghĩa là dữ liệu không rời máy bạn. Nội dung vẫn được gửi lên và lưu trên máy chủ của nhà cung cấp một thời gian.
 
@@ -63,7 +65,7 @@ Nếu giá bán hay chiết khấu cũng là bí mật kinh doanh, hãy hỏi c�
 
 ### Bước 4: Xóa khi xong việc
 
-Xong việc thì xóa cuộc trò chuyện, hoặc dùng chế độ trò chuyện tạm thời cho câu hỏi lẻ. Cả hai cách đều không xóa ngay lập tức khỏi máy chủ: ChatGPT có thể giữ tới 30 ngày, Gemini khi tắt Keep Activity giữ 72 giờ. Nhưng lịch sử của bạn sẽ ít thứ để lộ hơn.
+Xong việc thì xóa cuộc trò chuyện, hoặc dùng chế độ trò chuyện tạm thời cho câu hỏi lẻ. Cả hai cách đều không xóa ngay lập tức khỏi máy chủ: ChatGPT có thể giữ tới 30 ngày, Gemini khi tắt History giữ khoảng hai tháng. Nhưng lịch sử của bạn sẽ ít thứ để lộ hơn.
 
 ### Bước 5: Tách bạch việc riêng và việc công ty
 
