@@ -26,7 +26,7 @@ Real questions people search, in the order they will be written. `[ ]` to write,
 - [x] Shop online dùng AI trả lời tin nhắn khách: đừng dán những gì? — `shop-online-dung-ai-tra-loi-tin-nhan-khach`
 - [x] Gemini có đọc được Gmail và Google Drive của tôi không? — `gemini-co-doc-duoc-gmail-va-google-drive-khong`
 - [x] Cách viết câu lệnh (prompt) cho AI khi đã thay tên bằng mã — `viet-cau-lenh-cho-ai-khi-thay-ten-bang-ma`
-- [ ] Ẩn số CCCD, số tài khoản trong văn bản: làm thủ công hay dùng công cụ?
+- [x] Ẩn số CCCD, số tài khoản trong văn bản: làm thủ công hay dùng công cụ? — `an-so-cccd-so-tai-khoan-lam-tay-hay-dung-cong-cu`
 - [ ] Nhân viên ngân hàng, bảo hiểm dùng AI được không?
 - [ ] AI có "nhớ" thông tin tôi đã gửi trong các cuộc trò chuyện sau không?
 - [ ] Rò rỉ dữ liệu qua công cụ AI: những vụ việc thật và bài học cho dân văn phòng
