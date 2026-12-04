@@ -2,6 +2,8 @@
 title: Có nên dán thông tin khách hàng vào ChatGPT không?
 description: Dán họ tên, số điện thoại, số tài khoản của khách vào ChatGPT có rủi ro gì, và cách vẫn nhờ AI làm việc mà không để lộ thông tin của ai.
 date: 2026-10-25
+updated: 2026-12-04
+checked: 2026-12-04
 ---
 
 Câu trả lời ngắn: **không nên dán nguyên văn**. Nhưng bạn cũng không cần bỏ AI. Cách an toàn là thay những gì nhận ra được một người (họ tên, số điện thoại, số tài khoản, CCCD...) bằng mã trước khi gửi, để AI vẫn hiểu việc cần làm mà không biết bạn đang nói về ai. Bài này giải thích vì sao, và làm thế nào cho nhanh.
@@ -57,11 +59,11 @@ Vài mẹo nếu làm thủ công:
 
 [OfflineMask](../) làm đúng các bước trên, nhưng tự động và chạy hoàn toàn trên máy bạn:
 
-1. **Ẩn.** Dán văn bản hoặc mở tệp Excel, Word. OfflineMask tự tìm email, số điện thoại, số tài khoản, số thẻ, CCCD, mã số thuế..., và cả họ tên, địa chỉ khi bạn cài gói tiếng Việt. Bạn xem lại, bôi đen để ẩn thêm chỗ còn sót, rồi sao chép bản đã ẩn.
+1. **Ẩn.** Dán văn bản hoặc mở tệp Excel, Word. OfflineMask tự tìm email, số điện thoại, số tài khoản, CCCD, mã số thuế..., và cả họ tên, địa chỉ, số thẻ khi bạn cài gói tiếng Việt. Bạn xem lại, bôi đen để ẩn thêm chỗ còn sót, rồi sao chép bản đã ẩn.
 2. **Hỏi AI như mọi khi.** Dán bản đã ẩn vào ChatGPT, Claude hay Gemini.
 3. **Khôi phục.** Dán câu trả lời của AI vào lại OfflineMask, mọi mã tự đổi về thông tin thật.
 
-Bảng đối chiếu không bao giờ rời máy bạn, và ứng dụng chạy cả khi không có mạng, nên bạn có thể tự kiểm chứng bằng cách tắt Wi‑Fi. Trên macOS và Windows còn có Ẩn nhanh: bôi đen ngay trong ChatGPT rồi bấm một nút để ẩn tại chỗ.
+Bảng đối chiếu không bao giờ rời máy bạn, và ứng dụng chạy cả khi không có mạng, nên bạn có thể tự kiểm chứng bằng cách tắt Wi-Fi. Trên macOS và Windows còn có Ẩn nhanh: bôi đen ngay trong ChatGPT rồi bấm một nút để ẩn tại chỗ.
 
 Dù dùng cách nào, hãy luôn đọc lại bản đã ẩn trước khi gửi. Công cụ giúp bạn không sót, nhưng người quyết định cuối cùng vẫn là bạn.
 

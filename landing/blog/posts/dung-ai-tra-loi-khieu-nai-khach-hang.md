@@ -2,6 +2,8 @@
 title: Dùng AI trả lời khiếu nại khách hàng mà không lộ số điện thoại
 description: AI cần biết khách gặp chuyện gì để soạn thư trả lời, không cần số điện thoại hay địa chỉ. Thay chúng bằng mã trước khi dán, rồi đổi lại trên máy bạn.
 date: 2026-11-04
+updated: 2026-12-04
+checked: 2026-12-04
 ---
 
 Bạn vẫn nhờ ChatGPT, Claude hay Gemini tóm tắt và soạn thư trả lời khiếu nại được, mà không đưa số điện thoại của khách. Để viết một lời xin lỗi đúng mực, AI chỉ cần biết **khách gặp chuyện gì, đã chờ bao lâu và công ty đề nghị gì**. Số điện thoại, họ tên, địa chỉ giao hàng, email thì thay bằng mã như `[SDT_1]`, `[TEN_1]` trước khi dán, rồi đổi lại trên máy bạn khi nhận bản nháp. Cái khó là số điện thoại trong khiếu nại hay nằm ở những chỗ không ngờ. Bài này chỉ ra những chỗ đó và cách làm từng bước.
@@ -16,7 +18,7 @@ Một khiếu nại hiếm khi là một câu gọn gàng. Nó thường là c�
 - **Trong thông tin giao hàng** đi kèm địa chỉ: "Giao 12 Lê Lợi, P. Bến Thành, người nhận chị Hà 0912 345 678".
 - **Trong ảnh chụp màn hình** đơn hàng hay tin nhắn mà khách gửi kèm.
 
-Theo [Nghị định 356/2025/NĐ-CP](https://pbgdpl.cantho.gov.vn/quy-dinh-ve-danh-muc-du-lieu-ca-nhan-co-ban-va-danh-muc-du-lieu-ca-nhan-nhay-cam) hướng dẫn Luật Bảo vệ dữ liệu cá nhân (cùng có hiệu lực từ ngày 01/01/2026), họ tên, số điện thoại, nơi ở và địa chỉ liên hệ đều là **dữ liệu cá nhân cơ bản**. Khách đưa số điện thoại để được giao hàng và được gọi lại, không phải để số đó nằm trong lịch sử trò chuyện của một dịch vụ AI.
+Theo [Nghị định 356/2025/NĐ-CP](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-356-2025-nd-cp-468371.htm) hướng dẫn Luật Bảo vệ dữ liệu cá nhân (cùng có hiệu lực từ ngày 01/01/2026), họ tên, số điện thoại, nơi ở và địa chỉ liên hệ đều là **dữ liệu cá nhân cơ bản**. Khách đưa số điện thoại để được giao hàng và được gọi lại, không phải để số đó nằm trong lịch sử trò chuyện của một dịch vụ AI.
 
 ## AI cần gì để soạn thư trả lời khiếu nại?
 
@@ -83,7 +85,7 @@ Cách thay cả cột bằng mã trong Excel có trong bài [ẩn thông tin cá
 
 Mỗi ngày trả lời vài chục khiếu nại, dò tay từng số rất dễ sót. [OfflineMask](../) là ứng dụng miễn phí làm việc này ngay trên máy bạn, không cần mạng:
 
-1. **Ẩn.** Dán đoạn chat hay email khiếu nại vào. Ứng dụng tự tìm số điện thoại, email, số tài khoản, số thẻ, CCCD..., và cả họ tên, địa chỉ khi bạn cài gói tiếng Việt. Bạn xem lại, bôi đen để ẩn thêm chỗ còn sót như mã đơn hàng, rồi sao chép bản đã ẩn. File CSV, Excel xuất từ phần mềm quản lý cũng mở được, giữ nguyên định dạng. Ảnh chụp màn hình (PNG, JPG) và PDF scan được đọc chữ ngay trên máy; bản đã ẩn khi đó chỉ có chữ, không có ảnh.
+1. **Ẩn.** Dán đoạn chat hay email khiếu nại vào. Ứng dụng tự tìm số điện thoại, email, số tài khoản, CCCD..., và cả họ tên, địa chỉ, số thẻ khi bạn cài gói tiếng Việt. Bạn xem lại, bôi đen để ẩn thêm chỗ còn sót như mã đơn hàng, rồi sao chép bản đã ẩn. File CSV, Excel xuất từ phần mềm quản lý cũng mở được, giữ nguyên định dạng. Ảnh chụp màn hình (PNG, JPG) và PDF scan được đọc chữ ngay trên máy; bản đã ẩn khi đó chỉ có chữ, không có ảnh.
 2. **Hỏi AI.** Dán bản đã ẩn vào AI bạn hay dùng. Cùng một khách luôn mang cùng một mã, kiểu `[SDT_1_4e8c]`.
 3. **Khôi phục.** Dán thư trả lời của AI vào lại OfflineMask, các mã tự đổi về thông tin thật. Bảng đối chiếu không rời khỏi máy bạn.
 

@@ -2,13 +2,15 @@
 title: Nhân sự dùng AI viết đánh giá, tính lương: thông tin nào không đưa?
 description: Không đưa tình trạng sức khỏe, chuyện riêng, ảnh CCCD, mật khẩu; thay họ tên, CCCD, số tài khoản bằng mã; giữ nguyên số liệu và tiêu chí để AI vẫn làm đúng việc.
 date: 2026-11-01
+updated: 2026-12-04
+checked: 2026-12-04
 ---
 
 Nhân sự vẫn dùng ChatGPT, Claude hay Gemini để viết nhận xét đánh giá hay dựng bảng tính lương được, với ba nguyên tắc. Một: **không đưa vào** tình trạng sức khỏe, chuyện riêng tư, gia đình, tôn giáo của nhân viên, ảnh CCCD và mọi mật khẩu. Hai: **thay bằng mã** họ tên, số CCCD, mã số thuế, số điện thoại, số tài khoản, như `[TEN_1]`, `[STK_1]`. Ba: **giữ nguyên** kết quả công việc, tiêu chí, số ngày công và số tiền, vì AI cần chúng để làm đúng. Bài này chỉ cách làm với hai việc nhân sự hay nhờ AI nhất.
 
 ## Vì sao hồ sơ nhân sự cần cẩn thận hơn?
 
-Hồ sơ nhân sự gom gần như mọi thứ về một người: họ tên, CCCD, địa chỉ, người phụ thuộc, lương, số tài khoản, giấy nghỉ ốm, kỷ luật. Nhân viên đưa chúng cho công ty để làm hợp đồng và trả lương, không phải để gửi sang một dịch vụ khác. Pháp luật cũng xếp nhiều thứ trong đó vào nhóm cần bảo vệ chặt hơn. Theo [Nghị định 356/2025/NĐ-CP](https://pbgdpl.cantho.gov.vn/quy-dinh-ve-danh-muc-du-lieu-ca-nhan-co-ban-va-danh-muc-du-lieu-ca-nhan-nhay-cam) hướng dẫn [Luật Bảo vệ dữ liệu cá nhân](https://hatinh.gov.vn/vi/bai-viet/luat-bao-ve-du-lieu-ca-nhan-chinh-thuc-co-hieu-luc-thi-hanh-tu-ngay-112026) (có hiệu lực từ ngày 01/01/2026), **dữ liệu cá nhân nhạy cảm** gồm nhiều nhóm, trong đó có:
+Hồ sơ nhân sự gom gần như mọi thứ về một người: họ tên, CCCD, địa chỉ, người phụ thuộc, lương, số tài khoản, giấy nghỉ ốm, kỷ luật. Nhân viên đưa chúng cho công ty để làm hợp đồng và trả lương, không phải để gửi sang một dịch vụ khác. Pháp luật cũng xếp nhiều thứ trong đó vào nhóm cần bảo vệ chặt hơn. Theo [Nghị định 356/2025/NĐ-CP](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-356-2025-nd-cp-468371.htm) hướng dẫn [Luật Bảo vệ dữ liệu cá nhân](https://hatinh.gov.vn/vi/bai-viet/luat-bao-ve-du-lieu-ca-nhan-chinh-thuc-co-hieu-luc-thi-hanh-tu-ngay-112026) (có hiệu lực từ ngày 01/01/2026), **dữ liệu cá nhân nhạy cảm** gồm nhiều nhóm, trong đó có:
 
 - Tình trạng sức khỏe.
 - Thông tin về đời sống riêng tư, bí mật cá nhân, bí mật gia đình.
@@ -80,7 +82,7 @@ Nếu bạn dùng tài khoản ChatGPT cá nhân cho việc công ty, đọc th�
 
 Với vài chục bản đánh giá hay bảng lương trăm dòng, dò tay rất dễ sót. [OfflineMask](../) là ứng dụng miễn phí làm việc này ngay trên máy bạn, không cần mạng:
 
-1. **Ẩn.** Dán văn bản, hoặc mở file XLSX, XLS, CSV, DOCX, ODT. Ứng dụng tự tìm CCCD, mã số thuế, số tài khoản, số điện thoại, email, mật khẩu, và cả họ tên, địa chỉ, tên tổ chức khi bạn cài gói tiếng Việt. Bạn xem lại, ẩn thêm chỗ còn sót, rồi xuất bản đã ẩn, giữ nguyên định dạng. Có thể ẩn cả một thư mục bản đánh giá một lần.
+1. **Ẩn.** Dán văn bản, hoặc mở file XLSX, XLS, CSV, DOCX, ODT. Ứng dụng tự tìm CCCD, mã số thuế, số tài khoản, số điện thoại, email, và cả họ tên, địa chỉ, tên tổ chức, mật khẩu khi bạn cài gói tiếng Việt. Bạn xem lại, ẩn thêm chỗ còn sót, rồi xuất bản đã ẩn, giữ nguyên định dạng. Có thể ẩn cả một thư mục bản đánh giá một lần.
 2. **Hỏi AI.** Gửi bản đã ẩn cho AI bạn hay dùng. Cùng một người luôn mang cùng một mã, kiểu `[TEN_1_4e8c]`.
 3. **Khôi phục.** Dán câu trả lời của AI vào lại OfflineMask, các mã tự đổi về thông tin thật. Bảng đối chiếu không rời khỏi máy bạn.
 

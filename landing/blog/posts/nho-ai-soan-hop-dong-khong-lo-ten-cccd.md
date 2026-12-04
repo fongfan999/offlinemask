@@ -2,6 +2,8 @@
 title: Nhờ AI soạn hợp đồng mà không lộ tên, CCCD của các bên
 description: AI cần nội dung điều khoản chứ không cần biết các bên là ai. Thay họ tên, CCCD, địa chỉ, số tài khoản bằng mã, nhờ AI soạn, rồi điền lại trên máy bạn.
 date: 2026-10-28
+updated: 2026-12-04
+checked: 2026-12-04
 ---
 
 Bạn có thể nhờ ChatGPT, Claude hay Gemini soạn hoặc sửa hợp đồng mà không đưa tên, số CCCD của ai. Để viết điều khoản thuê nhà, mua bán hay dịch vụ, AI chỉ cần biết **loại hợp đồng, số tiền, thời hạn và các điều kiện**. Họ tên, ngày sinh, số CCCD, địa chỉ thường trú, số điện thoại, số tài khoản của các bên thì thay bằng mã như `[TEN_1]`, `[CCCD_1]` trước khi gửi, rồi đổi lại trên máy bạn khi nhận bản nháp. Bài này chỉ cách làm từng bước với một hợp đồng thuê nhà mẫu.
@@ -81,7 +83,7 @@ Giữ kín thông tin các bên cũng không chỉ là thói quen tốt: [Luật
 
 Với hợp đồng nhiều trang có phụ lục, dò tay từng số CCCD, từng lần tên xuất hiện rất dễ sót. [OfflineMask](../) là ứng dụng miễn phí làm việc này ngay trên máy bạn, không cần mạng:
 
-1. **Ẩn.** Mở file hợp đồng DOCX hoặc ODT. Ứng dụng tự tìm số CCCD, số điện thoại, số tài khoản, email, mã số thuế..., và cả họ tên, địa chỉ, tên tổ chức khi bạn cài gói tiếng Việt. Bạn xem lại, ẩn thêm chỗ còn sót, rồi xuất bản đã ẩn; định dạng của file được giữ nguyên. File PDF có chữ bên trong cũng mở được, khi đó bản đã ẩn là văn bản thuần; bản scan và hình ảnh thì chưa hỗ trợ.
+1. **Ẩn.** Mở file hợp đồng DOCX hoặc ODT. Ứng dụng tự tìm số CCCD, số điện thoại, số tài khoản, email, mã số thuế..., và cả họ tên, địa chỉ, tên tổ chức khi bạn cài gói tiếng Việt. Bạn xem lại, ẩn thêm chỗ còn sót, rồi xuất bản đã ẩn; định dạng của file được giữ nguyên. File PDF cũng mở được, kể cả bản scan hay ảnh chụp hợp đồng (PNG, JPG): chữ được đọc ngay trên máy, không gửi đi đâu, và bản đã ẩn khi đó là văn bản Markdown.
 2. **Hỏi AI.** Gửi bản đã ẩn cho AI bạn hay dùng. Cùng một người luôn mang cùng một mã, kiểu `[TEN_1_4e8c]`.
 3. **Khôi phục.** Dán câu trả lời của AI vào lại OfflineMask, các mã tự đổi về thông tin thật. Bảng đối chiếu không rời khỏi máy bạn.
 

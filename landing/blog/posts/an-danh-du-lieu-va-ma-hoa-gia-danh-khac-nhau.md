@@ -2,6 +2,8 @@
 title: Ẩn danh dữ liệu và mã hóa giả danh khác nhau thế nào?
 description: Ẩn danh là xóa hẳn dấu vết để không ai nhận ra người đó nữa. Mã hóa giả danh là thay tên bằng mã, vẫn đổi ngược được, nên dữ liệu vẫn là dữ liệu cá nhân.
 date: 2026-11-06
+updated: 2026-12-04
+checked: 2026-12-04
 ---
 
 Khác nhau ở chỗ **có quay lại được hay không**. Ẩn danh dữ liệu (anonymization) là thay đổi hoặc xóa thông tin đến mức không ai, kể cả bạn, còn nhận ra đó là người nào. Mã hóa giả danh (pseudonymization) là thay họ tên, số điện thoại... bằng mã như `[TEN_1]`, trong khi bảng đối chiếu mã nào là ai vẫn được giữ ở một chỗ riêng, nên lúc cần vẫn đổi ngược được. Vì vậy dữ liệu đã giả danh thường vẫn bị coi là dữ liệu cá nhân, còn dữ liệu đã ẩn danh thật sự thì không. Bài này giải thích từng khái niệm bằng ví dụ, rồi chỉ ra nên dùng cách nào khi nhờ AI.
@@ -82,7 +84,7 @@ Bài [có nên dán thông tin khách hàng vào ChatGPT](./co-nen-dan-thong-tin
 
 ## OfflineMask thuộc loại nào?
 
-[OfflineMask](../) làm **mã hóa giả danh**, ngay trên máy tính của bạn. Ứng dụng tự tìm email, số điện thoại, số tài khoản, số thẻ, CCCD, hộ chiếu, mã số thuế, mật khẩu, và cả họ tên, địa chỉ, tên tổ chức khi bạn cài gói tiếng Việt, rồi thay bằng mã như `[SDT_1_4e8c]`. Bạn xem lại, ẩn thêm chỗ còn sót, dán bản đã ẩn vào AI, rồi dán câu trả lời vào lại để các mã tự đổi về thông tin thật.
+[OfflineMask](../) làm **mã hóa giả danh**, ngay trên máy tính của bạn. Ứng dụng tự tìm email, số điện thoại, số tài khoản, CCCD, hộ chiếu, mã số thuế, và cả họ tên, địa chỉ, tên tổ chức, số thẻ, mật khẩu khi bạn cài gói tiếng Việt, rồi thay bằng mã như `[SDT_1_4e8c]`. Bạn xem lại, ẩn thêm chỗ còn sót, dán bản đã ẩn vào AI, rồi dán câu trả lời vào lại để các mã tự đổi về thông tin thật.
 
 Bảng đối chiếu ở lại trên máy bạn và không bao giờ được gửi đi; ứng dụng chạy cả khi không có mạng. Chi tiết lưu gì, ở đâu có ở trang [Quyền riêng tư](../privacy).
 

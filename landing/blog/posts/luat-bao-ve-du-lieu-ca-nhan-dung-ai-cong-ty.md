@@ -2,6 +2,8 @@
 title: Luật Bảo vệ dữ liệu cá nhân nói gì về việc dùng AI ở công ty?
 description: Luật không cấm dùng ChatGPT, nhưng dán dữ liệu khách hàng, nhân viên vào AI là xử lý dữ liệu cá nhân, phải đúng mục đích và có thể là chuyển dữ liệu ra nước ngoài.
 date: 2026-11-02
+updated: 2026-12-04
+checked: 2026-12-04
 ---
 
 [Luật Bảo vệ dữ liệu cá nhân](https://congbao.chinhphu.vn/van-ban/luat-so-91-2025-qh15-45578.htm) (Luật số 91/2025/QH15, có hiệu lực từ ngày 01/01/2026) **không cấm công ty dùng ChatGPT, Claude hay Gemini**. Nhưng khi bạn dán họ tên, số điện thoại, CCCD của khách hàng hay nhân viên vào một công cụ AI, đó là **xử lý dữ liệu cá nhân**: phải đúng mục đích đã nói với người đó, có căn cứ hợp pháp như sự đồng ý của họ, và nếu công cụ chạy trên nền tảng ở nước ngoài thì có thể bị coi là **chuyển dữ liệu cá nhân xuyên biên giới**, kèm thủ tục riêng. Cách đơn giản nhất để khỏi vướng là không đưa dữ liệu cá nhân vào AI ngay từ đầu. Bài này đi qua những điều luật liên quan và cách làm cụ thể.
@@ -38,7 +40,7 @@ Khi chuyển dữ liệu xuyên biên giới, tổ chức phải lập hồ sơ 
 
 Ngoài ra, Điều 4 nói mỗi người có nghĩa vụ "tôn trọng, bảo vệ dữ liệu cá nhân của người khác". Đó cũng là việc của từng nhân viên, không chỉ của công ty.
 
-Việt Nam cũng đã có [Luật Trí tuệ nhân tạo](https://pbgdpl.cantho.gov.vn/06-luat-co-hieu-luc-thi-hanh-tu-ngay-132026), hiệu lực từ ngày 01/3/2026. Bài này chỉ bàn chuyện dữ liệu cá nhân.
+Việt Nam cũng đã có [Luật Trí tuệ nhân tạo (Luật số 134/2025/QH15)](https://congbao.chinhphu.vn/van-ban/luat-so-134-2025-qh15-468694.htm), hiệu lực từ ngày 01/3/2026. Bài này chỉ bàn chuyện dữ liệu cá nhân.
 
 ## Có cách nào dùng AI mà không vướng những quy định này?
 
@@ -67,7 +69,7 @@ Cần nói rõ: thay tên bằng mã trong khi công ty vẫn giữ bảng đố
 
 Dò từng tên, từng số trong email dài hay bảng tính trăm dòng rất dễ sót. [OfflineMask](../) là ứng dụng miễn phí làm việc thay mã ngay trên máy tính:
 
-1. **Ẩn.** Dán văn bản hoặc mở tệp Excel, Word, PDF. Ứng dụng tự tìm email, số điện thoại, số tài khoản, số thẻ, CCCD, mã số thuế, và cả họ tên, địa chỉ, tên tổ chức khi bạn cài gói tiếng Việt. Bạn xem lại, ẩn thêm chỗ còn sót.
+1. **Ẩn.** Dán văn bản hoặc mở tệp Excel, Word, PDF. Ứng dụng tự tìm email, số điện thoại, số tài khoản, CCCD, mã số thuế, và cả họ tên, địa chỉ, tên tổ chức, số thẻ khi bạn cài gói tiếng Việt. Bạn xem lại, ẩn thêm chỗ còn sót.
 2. **Hỏi AI.** Dán bản đã ẩn vào công cụ AI công ty cho phép.
 3. **Khôi phục.** Dán câu trả lời vào lại OfflineMask, các mã tự đổi về thông tin thật.
 

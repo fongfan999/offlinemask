@@ -2,6 +2,8 @@
 title: Kế toán dùng ChatGPT an toàn với số tài khoản, mã số thuế thế nào?
 description: AI cần số tiền, ngày và nội dung nghiệp vụ, không cần số tài khoản hay mã số thuế cá nhân. Thay chúng bằng mã nhất quán trước khi dán, giữ nguyên các con số.
 date: 2026-10-30
+updated: 2026-12-04
+checked: 2026-12-04
 ---
 
 Kế toán vẫn dùng ChatGPT, Claude hay Gemini được cho đối chiếu sao kê, nhắc công nợ hay hỏi cách hạch toán, miễn là **không dán số tài khoản, mã số thuế cá nhân và tên người thật**. AI cần số tiền, ngày và nội dung nghiệp vụ, không cần biết ai là ai. Hãy thay số tài khoản, mã số thuế, họ tên bằng mã nhất quán như `[STK_1]`, `[MST_1]`, `[TEN_1]`, giữ nguyên các con số, và giữ bảng đối chiếu trên máy bạn. Bài này chỉ cách làm với ba việc kế toán hay nhờ AI nhất.
@@ -78,7 +80,7 @@ Hãy hỏi kế toán trưởng hoặc bộ phận pháp chế về quy định 
 
 Với sao kê vài trăm dòng, dò tay từng số rất dễ sót. [OfflineMask](../) là ứng dụng miễn phí làm việc này ngay trên máy bạn, không cần mạng:
 
-1. **Ẩn.** Dán văn bản, hoặc mở file XLSX, XLS, CSV, DOCX. Ứng dụng tự tìm số tài khoản, số thẻ, mã số thuế, CCCD, số điện thoại, email, mật khẩu, và cả họ tên, địa chỉ, tên tổ chức khi bạn cài gói tiếng Việt. Bạn xem lại, ẩn thêm chỗ còn sót, rồi xuất bản đã ẩn, giữ nguyên định dạng bảng. File PDF có chữ bên trong cũng mở được, khi đó bản đã ẩn là văn bản thuần; sao kê dạng ảnh chụp hay bản scan thì chưa hỗ trợ.
+1. **Ẩn.** Dán văn bản, hoặc mở file XLSX, XLS, CSV, DOCX. Ứng dụng tự tìm số tài khoản, mã số thuế, CCCD, số điện thoại, email, và cả họ tên, địa chỉ, tên tổ chức, số thẻ, mật khẩu khi bạn cài gói tiếng Việt. Bạn xem lại, ẩn thêm chỗ còn sót, rồi xuất bản đã ẩn, giữ nguyên định dạng bảng. Sao kê dạng PDF cũng mở được, kể cả bản scan hay ảnh chụp (PNG, JPG): chữ được đọc ngay trên máy, không gửi đi đâu, và bản đã ẩn khi đó là văn bản Markdown.
 2. **Hỏi AI.** Gửi bản đã ẩn cho AI bạn hay dùng. Cùng một người luôn mang cùng một mã, kiểu `[STK_1_4e8c]`, nên AI vẫn đối chiếu được.
 3. **Khôi phục.** Dán câu trả lời của AI vào lại OfflineMask, các mã tự đổi về thông tin thật. Bảng đối chiếu không rời khỏi máy bạn.
 
