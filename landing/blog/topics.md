@@ -27,7 +27,7 @@ Real questions people search, in the order they will be written. `[ ]` to write,
 - [x] Gemini có đọc được Gmail và Google Drive của tôi không? — `gemini-co-doc-duoc-gmail-va-google-drive-khong`
 - [x] Cách viết câu lệnh (prompt) cho AI khi đã thay tên bằng mã — `viet-cau-lenh-cho-ai-khi-thay-ten-bang-ma`
 - [x] Ẩn số CCCD, số tài khoản trong văn bản: làm thủ công hay dùng công cụ? — `an-so-cccd-so-tai-khoan-lam-tay-hay-dung-cong-cu`
-- [ ] Nhân viên ngân hàng, bảo hiểm dùng AI được không?
+- [x] Nhân viên ngân hàng, bảo hiểm dùng AI được không? — `nhan-vien-ngan-hang-bao-hiem-dung-ai-duoc-khong`
 - [ ] AI có "nhớ" thông tin tôi đã gửi trong các cuộc trò chuyện sau không?
 - [ ] Rò rỉ dữ liệu qua công cụ AI: những vụ việc thật và bài học cho dân văn phòng
 - [ ] Dùng AI phân tích dữ liệu khảo sát khách hàng mà không lộ danh tính người trả lời
@@ -37,3 +37,8 @@ Real questions people search, in the order they will be written. `[ ]` to write,
 - [ ] Bác sĩ, phòng khám dùng AI soạn giấy tờ thế nào để không lộ hồ sơ bệnh nhân?
 - [ ] Nhờ AI viết CV, thư xin việc: nên bỏ những thông tin cá nhân nào?
 - [ ] Chủ nhà trọ, môi giới bất động sản dùng AI soạn hợp đồng thuê mà không lộ CCCD khách
+- [ ] Dán đoạn chat Zalo với khách vào AI để tóm tắt: cần xóa những gì?
+- [ ] Nhờ AI dịch tài liệu có thông tin cá nhân sang tiếng Anh thế nào cho an toàn?
+- [ ] Dùng AI lọc hồ sơ ứng viên mà không lộ thông tin người nộp đơn
+- [ ] Gửi file PDF scan cho AI đọc: rủi ro và cách che thông tin trước
+- [ ] Nhờ AI viết báo cáo công nợ khách hàng mà không lộ tên khách
