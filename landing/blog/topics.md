@@ -31,7 +31,7 @@ Real questions people search, in the order they will be written. `[ ]` to write,
 - [x] AI có "nhớ" thông tin tôi đã gửi trong các cuộc trò chuyện sau không? — `ai-co-nho-thong-tin-cuoc-tro-chuyen-sau-khong`
 - [x] Rò rỉ dữ liệu qua công cụ AI: những vụ việc thật và bài học cho dân văn phòng — `ro-ri-du-lieu-qua-ai-vu-viec-that-bai-hoc`
 - [x] Dùng AI phân tích dữ liệu khảo sát khách hàng mà không lộ danh tính người trả lời — `dung-ai-phan-tich-khao-sat-khong-lo-nguoi-tra-loi`
-- [ ] Bộ kiểm tra nhanh trước khi dán bất cứ thứ gì vào AI
+- [x] Bộ kiểm tra nhanh trước khi dán bất cứ thứ gì vào AI — `kiem-tra-nhanh-truoc-khi-dan-vao-ai`
 - [ ] Gửi ảnh chụp CCCD cho AI đọc thông tin có an toàn không?
 - [ ] Dùng AI tóm tắt biên bản cuộc họp mà không lộ tên người phát biểu
 - [ ] Bác sĩ, phòng khám dùng AI soạn giấy tờ thế nào để không lộ hồ sơ bệnh nhân?
