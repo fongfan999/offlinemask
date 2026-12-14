@@ -32,7 +32,7 @@ Real questions people search, in the order they will be written. `[ ]` to write,
 - [x] Rò rỉ dữ liệu qua công cụ AI: những vụ việc thật và bài học cho dân văn phòng — `ro-ri-du-lieu-qua-ai-vu-viec-that-bai-hoc`
 - [x] Dùng AI phân tích dữ liệu khảo sát khách hàng mà không lộ danh tính người trả lời — `dung-ai-phan-tich-khao-sat-khong-lo-nguoi-tra-loi`
 - [x] Bộ kiểm tra nhanh trước khi dán bất cứ thứ gì vào AI — `kiem-tra-nhanh-truoc-khi-dan-vao-ai`
-- [ ] Gửi ảnh chụp CCCD cho AI đọc thông tin có an toàn không?
+- [x] Gửi ảnh chụp CCCD cho AI đọc thông tin có an toàn không? — `gui-anh-chup-cccd-cho-ai-doc-thong-tin`
 - [ ] Dùng AI tóm tắt biên bản cuộc họp mà không lộ tên người phát biểu
 - [ ] Bác sĩ, phòng khám dùng AI soạn giấy tờ thế nào để không lộ hồ sơ bệnh nhân?
 - [ ] Nhờ AI viết CV, thư xin việc: nên bỏ những thông tin cá nhân nào?
@@ -42,3 +42,8 @@ Real questions people search, in the order they will be written. `[ ]` to write,
 - [ ] Dùng AI lọc hồ sơ ứng viên mà không lộ thông tin người nộp đơn
 - [ ] Gửi file PDF scan cho AI đọc: rủi ro và cách che thông tin trước
 - [ ] Nhờ AI viết báo cáo công nợ khách hàng mà không lộ tên khách
+- [ ] Dùng AI viết thông báo nội bộ có tên nhân viên: cần ẩn gì?
+- [ ] Nhờ AI kiểm tra lỗi chính tả văn bản có thông tin khách hàng có an toàn không?
+- [ ] Gửi sao kê ngân hàng cho AI phân tích chi tiêu: nên che những gì?
+- [ ] Dùng AI soạn đơn từ, giấy ủy quyền mà không lộ CCCD người ủy quyền
+- [ ] Nhờ AI phân tích danh sách khách hàng trong file CSV mà không lộ số điện thoại
