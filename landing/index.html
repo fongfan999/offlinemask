@@ -3,6 +3,26 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script>
+      (() => {
+        try {
+          if (sessionStorage.getItem("om-lang") === "vi") return;
+          if (/bot|crawl|spider|slurp|mediapartners/i.test(navigator.userAgent)) return;
+          if (document.referrer && new URL(document.referrer).origin === location.origin) {
+            sessionStorage.setItem("om-lang", "vi");
+            return;
+          }
+          const langs = navigator.languages?.length
+            ? navigator.languages
+            : [navigator.language || ""];
+          if (!langs.some((lang) => /^vi\b/i.test(lang))) {
+            location.replace("./en/" + location.search + location.hash);
+          }
+        } catch {
+          // Stay on the Vietnamese page if storage or URL parsing is unavailable.
+        }
+      })();
+    </script>
     <meta
       name="description"
       content="AI không nên biết bạn đang nói về ai. OfflineMask thay tên, số tài khoản, CCCD bằng mã ngay trên máy trước khi bạn hỏi AI (ChatGPT, Claude, Gemini...), rồi đổi lại trong câu trả lời."

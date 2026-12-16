@@ -741,6 +741,14 @@ export function initOfflineMask(root) {
   // The main button points at the choices until the visitor's own download is known.
   const showPlatforms = (event) => {
     if (event.target.closest('a[href="#om-platforms"]')) platforms.open = true;
+    const langLink = event.target.closest("[data-om-lang]");
+    if (langLink) {
+      try {
+        sessionStorage.setItem("om-lang", langLink.dataset.omLang);
+      } catch {
+        // Ignore storage errors in restricted browsing modes.
+      }
+    }
   };
   root.addEventListener("click", showPlatforms);
   // Opening the list makes the page longer, so the dock's "to the end of the page" trigger is
