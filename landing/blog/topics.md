@@ -33,7 +33,7 @@ Real questions people search, in the order they will be written. `[ ]` to write,
 - [x] Dùng AI phân tích dữ liệu khảo sát khách hàng mà không lộ danh tính người trả lời — `dung-ai-phan-tich-khao-sat-khong-lo-nguoi-tra-loi`
 - [x] Bộ kiểm tra nhanh trước khi dán bất cứ thứ gì vào AI — `kiem-tra-nhanh-truoc-khi-dan-vao-ai`
 - [x] Gửi ảnh chụp CCCD cho AI đọc thông tin có an toàn không? — `gui-anh-chup-cccd-cho-ai-doc-thong-tin`
-- [ ] Dùng AI tóm tắt biên bản cuộc họp mà không lộ tên người phát biểu
+- [x] Dùng AI tóm tắt biên bản cuộc họp mà không lộ tên người phát biểu — `dung-ai-tom-tat-bien-ban-hop-khong-lo-ten`
 - [ ] Bác sĩ, phòng khám dùng AI soạn giấy tờ thế nào để không lộ hồ sơ bệnh nhân?
 - [ ] Nhờ AI viết CV, thư xin việc: nên bỏ những thông tin cá nhân nào?
 - [ ] Chủ nhà trọ, môi giới bất động sản dùng AI soạn hợp đồng thuê mà không lộ CCCD khách
