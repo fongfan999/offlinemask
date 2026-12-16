@@ -163,6 +163,46 @@
   z-index: 40;
   translate: -50% 0;
 }
+/* Quiet language switcher in the top-right corner of the hero; scrolls away with the top of
+   the page so it never overlaps headings below or interferes with the centered logo. */
+.om-lang {
+  position: absolute;
+  top: 26px;
+  right: var(--gutter);
+  z-index: 40;
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 4px;
+  border: 1px solid color-mix(in srgb, var(--line-strong) 70%, transparent);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--paper-raised) 92%, transparent);
+  box-shadow: 0 6px 18px -10px #0f1a4a45;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  line-height: 1;
+}
+.om-lang a,
+.om-lang span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 34px;
+  padding: 6px 9px;
+  border-radius: 999px;
+  color: var(--ink-muted);
+  transition:
+    color 0.2s ease,
+    background-color 0.2s ease;
+}
+.om-lang a:hover {
+  color: var(--ink);
+}
+.om-lang [aria-current="page"] {
+  background: var(--accent);
+  color: var(--on-accent);
+}
 @supports (animation-timeline: scroll()) {
   @media (prefers-reduced-motion: no-preference) {
     .om-top {
@@ -2203,6 +2243,17 @@
      against the 64 px one on wide screens. */
   .om-top {
     top: 12px;
+  }
+  .om-lang {
+    top: 15px;
+    right: var(--gutter);
+    padding: 3px;
+    font-size: 12px;
+  }
+  .om-lang a,
+  .om-lang span {
+    min-width: 28px;
+    padding: 5px 7px;
   }
   .om-logo {
     gap: 8px;

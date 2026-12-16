@@ -34,7 +34,7 @@ export function faq(fragment) {
       if (!button || !answer) throw new Error("A FAQ entry has no question or answer");
       // The "+" in the button is decoration.
       return {
-        question: text(button.replace(/<span[^>]*>[\s\S]*?<\/span>/g, "")),
+        question: text(button.replace(/<span[^>]*>[\s\S]*?<\/span\s*>/g, "")),
         answer: text(answer),
       };
     });
@@ -69,30 +69,42 @@ export function detects(fragment) {
   return { builtIn: names(builtIn), pack: names(pack) };
 }
 
-/** The `<script type="application/ld+json">` for the home page. */
-export function structuredData({ fragment, description, version, storeId }) {
+/** The `<script type="application/ld+json">` for the Vietnamese or English landing page. */
+export function structuredData({ fragment, description, version, storeId, lang = "vi" }) {
+  const isEnglish = lang === "en";
+  const pageUrl = isEnglish ? `${site}/en/` : `${site}/`;
+  const primary = isEnglish
+    ? {
+        "@type": "WebPage",
+        url: pageUrl,
+        name: "OfflineMask - AI shouldn't know who you're talking about",
+        description,
+        inLanguage: "en",
+        about: { "@id": `${site}/#app` },
+      }
+    : {
+        "@type": "SoftwareApplication",
+        "@id": `${site}/#app`,
+        name: "OfflineMask",
+        url: pageUrl,
+        description,
+        image: `${site}/og.png`,
+        inLanguage: "vi",
+        applicationCategory: "SecurityApplication",
+        operatingSystem: "macOS, Windows, Linux",
+        softwareVersion: version,
+        downloadUrl: `${site}/#om-download`,
+        isAccessibleForFree: true,
+        offers: { "@type": "Offer", price: "0", priceCurrency: "VND" },
+        ...(storeId ? { sameAs: elsewhere(storeId) } : {}),
+        publisher: { "@type": "Organization", name: "Wot Da Fong", url: "https://wotdafong.dev" },
+      };
   const graph = [
-    {
-      "@type": "SoftwareApplication",
-      "@id": `${site}/#app`,
-      name: "OfflineMask",
-      url: `${site}/`,
-      description,
-      image: `${site}/og.png`,
-      inLanguage: "vi",
-      applicationCategory: "SecurityApplication",
-      operatingSystem: "macOS, Windows, Linux",
-      softwareVersion: version,
-      downloadUrl: `${site}/#om-download`,
-      isAccessibleForFree: true,
-      offers: { "@type": "Offer", price: "0", priceCurrency: "VND" },
-      ...(storeId ? { sameAs: elsewhere(storeId) } : {}),
-      publisher: { "@type": "Organization", name: "Wot Da Fong", url: "https://wotdafong.dev" },
-    },
+    primary,
     {
       "@type": "FAQPage",
-      url: `${site}/`,
-      inLanguage: "vi",
+      url: pageUrl,
+      inLanguage: lang,
       mainEntity: faq(fragment).map(({ question, answer }) => ({
         "@type": "Question",
         name: question,
@@ -187,6 +199,7 @@ export function changedUrls(paths) {
     "landing/privacy.html": "/privacy",
     "landing/install.html": "/install",
     "landing/en/index.html": "/en/",
+    "landing/en/product.html": "/en/",
   };
   const urls = new Set();
   for (const path of paths) {

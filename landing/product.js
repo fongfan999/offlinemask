@@ -6,11 +6,45 @@ import { showLatest } from "./latest.js";
 
 gsap.registerPlugin(ScrollTrigger, ScrambleTextPlugin);
 
-const downloadLabels = {
-  "mac-arm": "Tải cho máy Mac",
-  "mac-intel": "Tải cho máy Mac",
-  windows: "Tải cho Windows",
+const copyByLang = {
+  vi: {
+    downloadLabels: {
+      "mac-arm": "Tải cho máy Mac",
+      "mac-intel": "Tải cho máy Mac",
+      windows: "Tải cho Windows",
+    },
+    noAccount: "Không cần tài khoản",
+    maskedCount: (count) => `Đã ẩn ${count} thông tin`,
+    foundCount: (count) => `Tìm thấy ${count} thông tin`,
+    maskedKicker: "Bản đã ẩn",
+    originalKicker: "Bản gốc",
+    quickSelectMessage: "Bôi đen cả tin nhắn…",
+    quickMasked: "Đã ẩn 2 thông tin ngay tại chỗ",
+    quickSelectReply: "Bôi đen câu trả lời có mã…",
+    quickRestored: "Đã khôi phục 2 mã ngay tại chỗ",
+    sheetFound: "Tìm thấy 3 cột",
+    sheetFoundNote: "30 dòng · 90 thông tin riêng",
+  },
+  en: {
+    downloadLabels: {
+      "mac-arm": "Download for Mac",
+      "mac-intel": "Download for Mac",
+      windows: "Download for Windows",
+    },
+    noAccount: "No account needed",
+    maskedCount: (count) => `${count} details masked`,
+    foundCount: (count) => `${count} details found`,
+    maskedKicker: "Masked copy",
+    originalKicker: "Original",
+    quickSelectMessage: "Highlight the message…",
+    quickMasked: "2 details masked in place",
+    quickSelectReply: "Highlight the reply with codes…",
+    quickRestored: "2 codes restored in place",
+    sheetFound: "3 columns found",
+    sheetFoundNote: "30 rows · 90 private details",
+  },
 };
+const pageCopy = (root) => copyByLang[root.lang === "en" ? "en" : "vi"];
 
 /** The visitor's desktop build, or undefined where one button cannot choose (Linux, phones). */
 async function detectPlatform() {
@@ -251,13 +285,16 @@ function setupSceneLoops(root, motion) {
   // The cuts run as their own short timelines, started by the loop.
   const cuts = new Set();
   const stopCuts = () => cuts.forEach((cut) => cut.progress(1).kill());
+  const copy = pageCopy(root);
   // Step 1's card before and after masking: its pill and label follow the values.
   function setDocState(scene, count, masked) {
     const pill = scene.querySelector('[data-om-part="doc-count"]');
-    pill.textContent = masked ? `Đã ẩn ${count} thông tin` : `Tìm thấy ${count} thông tin`;
+    pill.textContent = masked ? copy.maskedCount(count) : copy.foundCount(count);
     pill.classList.toggle("om-scene-pill-warm", !masked);
     pill.classList.toggle("om-scene-pill-cobalt", masked);
-    scene.querySelector("[data-om-doc-kicker]").textContent = masked ? "Bản đã ẩn" : "Bản gốc";
+    scene.querySelector("[data-om-doc-kicker]").textContent = masked
+      ? copy.maskedKicker
+      : copy.originalKicker;
   }
   // The "before" state of each illustration.
   function prime(index) {
@@ -375,6 +412,7 @@ function setupQuick(root, motion, phone) {
   // On a phone the window is narrow and the reply's empty seat would look like a hole for most
   // of the loop, so the reply waits as a ghost (faint, in place) rather than unseen.
   const waiting = phone ? { autoAlpha: 0.3, y: 0 } : { autoAlpha: 0, y: 10 };
+  const copy = pageCopy(root);
   const quick = root.querySelector("[data-om-quick]");
   const [askSel, replySel] = quick.querySelectorAll("[data-om-sel]");
   const [askCircle, replyCircle] = quick.querySelectorAll("[data-om-circle]");
@@ -402,7 +440,7 @@ function setupQuick(root, motion, phone) {
     gsap.set([askSel, replySel], { backgroundSize: "0% 100%" });
     gsap.set([askCircle, replyCircle], { scale: 0 });
     gsap.set(reply, waiting);
-    say("Bôi đen cả tin nhắn…", false);
+    say(copy.quickSelectMessage, false);
   };
   const scramble = (values, key, className) => (tween, at) =>
     values.forEach((value, k) =>
@@ -421,17 +459,17 @@ function setupQuick(root, motion, phone) {
     .to(askCircle, press, 2.2)
     .to(askSel, { backgroundSize: "0% 100%", duration: 0.3 }, 2.5)
     .to(askCircle, { scale: 0, duration: 0.25 }, 2.5)
-    .call(() => say("Đã ẩn 2 thông tin ngay tại chỗ", true), [], 2.6);
+    .call(() => say(copy.quickMasked, true), [], 2.6);
   scramble(askValues, "code", "om-coded")(loop, 2.5);
   loop
     .to(reply, { autoAlpha: 1, y: 0, duration: 0.5, ease: "expo.out" }, 3.9)
-    .call(() => say("Bôi đen câu trả lời có mã…", false), [], 4.6)
+    .call(() => say(copy.quickSelectReply, false), [], 4.6)
     .to(replySel, select, 4.8)
     .to(replyCircle, pop, 5.6)
     .to(replyCircle, press, 6.4)
     .to(replySel, { backgroundSize: "0% 100%", duration: 0.3 }, 6.7)
     .to(replyCircle, { scale: 0, duration: 0.25 }, 6.7)
-    .call(() => say("Đã khôi phục 2 mã ngay tại chỗ", true), [], 6.8);
+    .call(() => say(copy.quickRestored, true), [], 6.8);
   scramble(replyValues, "real", "om-real")(loop, 6.7);
   loop.to({}, { duration: 2.4 }, 7.6);
   const watch = ScrollTrigger.create({
@@ -456,6 +494,7 @@ function setupQuick(root, motion, phone) {
  */
 function setupSheet(root, motion) {
   if (!motion) return () => {};
+  const copy = pageCopy(root);
   const sheet = root.querySelector("[data-om-sheet]");
   const pill = sheet.querySelector("[data-om-sheet-pill]");
   const note = sheet.querySelector("[data-om-sheet-note]");
@@ -468,9 +507,9 @@ function setupSheet(root, motion) {
       cell.textContent = cell.dataset.real;
       cell.classList.add("om-plain");
     });
-    pill.textContent = "Tìm thấy 3 cột";
+    pill.textContent = copy.sheetFound;
     pill.classList.replace("om-scene-pill-cobalt", "om-scene-pill-warm");
-    note.textContent = "30 dòng · 90 thông tin riêng";
+    note.textContent = copy.sheetFoundNote;
   };
   const maskPass = () => {
     const play = gsap.timeline();
@@ -755,12 +794,13 @@ export function initOfflineMask(root) {
       platforms.open = true;
       return;
     }
+    const copy = pageCopy(root);
     for (const download of downloads) {
       download.link.href = link.href;
-      download.label.textContent = link.dataset.omLabel ?? downloadLabels[platform];
+      download.label.textContent = link.dataset.omLabel ?? copy.downloadLabels[platform];
     }
     const kind = link.closest("div").querySelector("dt").textContent;
-    detail.textContent = `${kind} · ${link.textContent} · Không cần tài khoản`;
+    detail.textContent = `${kind} · ${link.textContent} · ${copy.noAccount}`;
   });
 
   media.add(

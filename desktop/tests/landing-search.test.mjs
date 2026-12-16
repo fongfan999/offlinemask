@@ -19,6 +19,10 @@ import {
 } from "../../landing/search.js";
 
 const fragment = readFileSync(new URL("../../landing/product.html", import.meta.url), "utf8");
+const englishFragment = readFileSync(
+  new URL("../../landing/en/product.html", import.meta.url),
+  "utf8",
+);
 
 test("every question on the page is in the FAQ structured data, as plain text", () => {
   const entries = faq(fragment);
@@ -129,6 +133,7 @@ test("a push's changed files become the URLs IndexNow is told about", () => {
       "landing/product.css",
       "landing/privacy.html",
       "landing/en/index.html",
+      "landing/en/product.html",
       "desktop/src/App.vue",
     ]),
     [
@@ -145,8 +150,9 @@ test("a push's changed files become the URLs IndexNow is told about", () => {
   assert.match(indexNowKey, /^[a-zA-Z0-9-]{8,128}$/);
 });
 
-// The English page (decision 0201): it and the home page each name both languages and a default,
-// as hreflang requires, and it lists the same formats as the home page.
+// The English landing page (decisions 0201, 0203): it and the home page each name both
+// languages and a default, as hreflang requires, and it lists the same formats and valid FAQ
+// structured data as the home page.
 test("the home and English pages point at each other with hreflang", () => {
   const read = (file) => readFileSync(new URL(`../../landing/${file}`, import.meta.url), "utf8");
   const alternates = (html) =>
@@ -166,9 +172,34 @@ test("the home and English pages point at each other with hreflang", () => {
   assert.deepEqual(alternates(english), expected);
   assert.match(english, /<html lang="en"/);
   assert.match(english, /<link rel="canonical" href="https:\/\/offlinemask\.com\/en\/" \/>/);
-  assert.match(fragment, /href="\.\/en\/"/, "the home footer links the English page");
-  const listed = /<span data-om-formats>([^<]+)<\/span>/.exec(english)[1];
-  assert.equal(listed, formats(fragment).names.join(", "));
+  assert.match(fragment, /href="\.\/en\/"/, "the home page links the English page");
+  assert.match(englishFragment, /href="\.\.\/"/, "the English page links the Vietnamese page");
+  assert.deepEqual(formats(englishFragment).names, formats(fragment).names);
+  const enFaq = faq(englishFragment);
+  assert.equal(enFaq.length, englishFragment.match(/<div class="om-q"/g).length);
+  for (const { question, answer } of enFaq) {
+    assert.ok(question.endsWith("?"), question);
+    assert.ok(answer.length > 20, question);
+    assert.doesNotMatch(question, /[<>+]|&\w+;|\s{2}/);
+    assert.doesNotMatch(answer, /[<>]|&\w+;|\s{2}/);
+  }
+  const script = structuredData({
+    fragment: englishFragment,
+    description: "English description",
+    version: "2.3.0",
+    storeId: "9ABC",
+    lang: "en",
+  });
+  const json = /^<script type="application\/ld\+json">(.*)<\/script>$/.exec(script)[1];
+  const {
+    "@graph": [page, questions],
+  } = JSON.parse(json);
+  assert.equal(page["@type"], "WebPage");
+  assert.equal(page.inLanguage, "en");
+  assert.deepEqual(page.about, { "@id": "https://offlinemask.com/#app" });
+  assert.equal(questions["@type"], "FAQPage");
+  assert.equal(questions.inLanguage, "en");
+  assert.equal(questions.mainEntity.length, enFaq.length);
 });
 
 // The page once listed card numbers and passwords as built in, but the app finds them only with

@@ -32,6 +32,7 @@ import {
 import worker, { latestRelease } from "./worker.js";
 
 const fragment = new URL("./product.html", import.meta.url);
+const englishFragment = new URL("./en/product.html", import.meta.url);
 const { storeId } = JSON.parse(
   readFileSync(new URL("../desktop/store/microsoft-store.json", import.meta.url), "utf8"),
 );
@@ -49,13 +50,15 @@ const release = await latestRelease().catch((error) => {
   console.warn(`Latest release unavailable (${error.message}); the page names ${version}.`);
   return { version, date: /^\d{4}-\d{2}-\d{2}$/.test(date) ? date : undefined };
 });
-const withRelease = (html) =>
+const withRelease = (html, lang = "vi") =>
   html
     .replaceAll("__OM_VERSION__", release.version)
-    .replaceAll("__OM_RELEASE_DATE__", release.date ? releaseDay(release.date) : "")
+    .replaceAll("__OM_RELEASE_DATE__", release.date ? releaseDay(release.date, lang) : "")
     .replaceAll("__OM_STORE_ID__", storeId);
 const productPage = () => readFileSync(fragment, "utf8");
+const englishProductPage = () => readFileSync(englishFragment, "utf8");
 const home = fileURLToPath(new URL("./index.html", import.meta.url));
+const englishHome = fileURLToPath(new URL("./en/index.html", import.meta.url));
 const blogTemplate = new URL("./blog/index.html", import.meta.url);
 // Each page's own title and description, for llms.txt.
 const pageFiles = {
@@ -153,19 +156,23 @@ export default defineConfig({
       name: "offlinemask-product-page",
       transformIndexHtml: {
         order: "pre",
-        handler: (html) =>
-          withRelease(
-            html
-              .replace("<!-- product-page -->", productPage())
-              .replace("<!-- structured-data -->", () =>
-                structuredData({
-                  fragment: productPage(),
-                  description: /<meta\s+name="description"\s+content="([^"]+)"/.exec(html)[1],
-                  version: release.version,
-                  storeId,
-                }),
-              ),
-          ),
+        handler(html, { filename }) {
+          const isEnglish = filename === englishHome;
+          const lang = isEnglish ? "en" : "vi";
+          const body = () => (isEnglish ? englishProductPage() : productPage());
+          return withRelease(
+            html.replace("<!-- product-page -->", body).replace("<!-- structured-data -->", () =>
+              structuredData({
+                fragment: body(),
+                description: /<meta\s+name="description"\s+content="([^"]+)"/.exec(html)[1],
+                version: release.version,
+                storeId,
+                lang,
+              }),
+            ),
+            lang,
+          );
+        },
       },
       generateBundle() {
         this.emitFile({
@@ -230,9 +237,10 @@ export default defineConfig({
           reply.headers.forEach((value, name) => response.setHeader(name, value));
           response.end(Buffer.from(await reply.arrayBuffer()));
         });
-        server.watcher.add(fileURLToPath(fragment));
+        server.watcher.add([fileURLToPath(fragment), fileURLToPath(englishFragment)]);
         server.watcher.on("change", (path) => {
-          if (path === fileURLToPath(fragment)) server.ws.send({ type: "full-reload" });
+          if (path === fileURLToPath(fragment) || path === fileURLToPath(englishFragment))
+            server.ws.send({ type: "full-reload" });
         });
       },
     },
@@ -250,16 +258,16 @@ export default defineConfig({
         handler(html, { filename, bundle }) {
           // The home page's hero uses all four font files; asking for them up front means they
           // usually arrive before the first paint rather than swapping in after it.
-          const fonts =
-            filename === home
-              ? Object.keys(bundle)
-                  .filter((file) => file.endsWith(".woff2"))
-                  .map(
-                    (file) =>
-                      `<link rel="preload" href="./${file}" as="font" type="font/woff2" crossorigin>`,
-                  )
-                  .join("")
-              : "";
+          const fontPrefix = filename === home ? "./" : filename === englishHome ? "../" : "";
+          const fonts = fontPrefix
+            ? Object.keys(bundle)
+                .filter((file) => file.endsWith(".woff2"))
+                .map(
+                  (file) =>
+                    `<link rel="preload" href="${fontPrefix}${file}" as="font" type="font/woff2" crossorigin>`,
+                )
+                .join("")
+            : "";
           return html
             .replace("</title>", `</title>${fonts}`)
             .replace(
