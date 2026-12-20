@@ -35,7 +35,7 @@ Real questions people search, in the order they will be written. `[ ]` to write,
 - [x] Gửi ảnh chụp CCCD cho AI đọc thông tin có an toàn không? — `gui-anh-chup-cccd-cho-ai-doc-thong-tin`
 - [x] Dùng AI tóm tắt biên bản cuộc họp mà không lộ tên người phát biểu — `dung-ai-tom-tat-bien-ban-hop-khong-lo-ten`
 - [x] Bác sĩ, phòng khám dùng AI soạn giấy tờ thế nào để không lộ hồ sơ bệnh nhân? — `bac-si-phong-kham-dung-ai-khong-lo-ho-so-benh-nhan`
-- [ ] Nhờ AI viết CV, thư xin việc: nên bỏ những thông tin cá nhân nào?
+- [x] Nhờ AI viết CV, thư xin việc: nên bỏ những thông tin cá nhân nào? — `nho-ai-viet-cv-thu-xin-viec-nen-bo-thong-tin-nao`
 - [ ] Chủ nhà trọ, môi giới bất động sản dùng AI soạn hợp đồng thuê mà không lộ CCCD khách
 - [ ] Dán đoạn chat Zalo với khách vào AI để tóm tắt: cần xóa những gì?
 - [ ] Nhờ AI dịch tài liệu có thông tin cá nhân sang tiếng Anh thế nào cho an toàn?
