@@ -36,9 +36,9 @@ Real questions people search, in the order they will be written. `[ ]` to write,
 - [x] Dùng AI tóm tắt biên bản cuộc họp mà không lộ tên người phát biểu — `dung-ai-tom-tat-bien-ban-hop-khong-lo-ten`
 - [x] Bác sĩ, phòng khám dùng AI soạn giấy tờ thế nào để không lộ hồ sơ bệnh nhân? — `bac-si-phong-kham-dung-ai-khong-lo-ho-so-benh-nhan`
 - [x] Nhờ AI viết CV, thư xin việc: nên bỏ những thông tin cá nhân nào? — `nho-ai-viet-cv-thu-xin-viec-nen-bo-thong-tin-nao`
-- [ ] Chủ nhà trọ, môi giới bất động sản dùng AI soạn hợp đồng thuê mà không lộ CCCD khách
-- [ ] Dán đoạn chat Zalo với khách vào AI để tóm tắt: cần xóa những gì?
-- [ ] Nhờ AI dịch tài liệu có thông tin cá nhân sang tiếng Anh thế nào cho an toàn?
+- [-] Chủ nhà trọ, môi giới bất động sản dùng AI soạn hợp đồng thuê mà không lộ CCCD khách — trùng `nho-ai-soan-hop-dong-khong-lo-ten-cccd`, vốn đã lấy hợp đồng thuê nhà làm ví dụ
+- [-] Dán đoạn chat Zalo với khách vào AI để tóm tắt: cần xóa những gì? — trùng `shop-online-dung-ai-tra-loi-tin-nhan-khach`, `dung-ai-tra-loi-khieu-nai-khach-hang` và `dung-ai-tom-tat-bien-ban-hop-khong-lo-ten`
+- [x] Nhờ AI dịch tài liệu có thông tin cá nhân sang tiếng Anh thế nào cho an toàn? — `nho-ai-dich-tai-lieu-thong-tin-ca-nhan-tieng-anh`
 - [ ] Dùng AI lọc hồ sơ ứng viên mà không lộ thông tin người nộp đơn
 - [ ] Gửi file PDF scan cho AI đọc: rủi ro và cách che thông tin trước
 - [ ] Nhờ AI viết báo cáo công nợ khách hàng mà không lộ tên khách
@@ -47,3 +47,8 @@ Real questions people search, in the order they will be written. `[ ]` to write,
 - [ ] Gửi sao kê ngân hàng cho AI phân tích chi tiêu: nên che những gì?
 - [ ] Dùng AI soạn đơn từ, giấy ủy quyền mà không lộ CCCD người ủy quyền
 - [ ] Nhờ AI phân tích danh sách khách hàng trong file CSV mà không lộ số điện thoại
+- [ ] Dùng AI viết thư giới thiệu, thư xác nhận cho nhân viên mà không lộ thông tin cá nhân
+- [ ] Nhờ AI đọc bảng chấm công, file Excel nghỉ phép mà không lộ lý do nghỉ của nhân viên
+- [ ] Dùng AI soạn báo giá, hồ sơ dự thầu có thông tin khách hàng: cần ẩn gì?
+- [ ] Nhờ AI viết lại nhận xét, phản hồi của khách để đăng lên trang web mà không lộ danh tính
+- [ ] Dùng AI hỗ trợ quản lý chung cư, tòa nhà: danh sách cư dân nên xử lý thế nào trước khi gửi?
