@@ -39,7 +39,7 @@ Real questions people search, in the order they will be written. `[ ]` to write,
 - [-] Chủ nhà trọ, môi giới bất động sản dùng AI soạn hợp đồng thuê mà không lộ CCCD khách — trùng `nho-ai-soan-hop-dong-khong-lo-ten-cccd`, vốn đã lấy hợp đồng thuê nhà làm ví dụ
 - [-] Dán đoạn chat Zalo với khách vào AI để tóm tắt: cần xóa những gì? — trùng `shop-online-dung-ai-tra-loi-tin-nhan-khach`, `dung-ai-tra-loi-khieu-nai-khach-hang` và `dung-ai-tom-tat-bien-ban-hop-khong-lo-ten`
 - [x] Nhờ AI dịch tài liệu có thông tin cá nhân sang tiếng Anh thế nào cho an toàn? — `nho-ai-dich-tai-lieu-thong-tin-ca-nhan-tieng-anh`
-- [ ] Dùng AI lọc hồ sơ ứng viên mà không lộ thông tin người nộp đơn
+- [x] Dùng AI lọc hồ sơ ứng viên mà không lộ thông tin người nộp đơn — `dung-ai-loc-ho-so-ung-vien-khong-lo-thong-tin`
 - [ ] Gửi file PDF scan cho AI đọc: rủi ro và cách che thông tin trước
 - [ ] Nhờ AI viết báo cáo công nợ khách hàng mà không lộ tên khách
 - [ ] Dùng AI viết thông báo nội bộ có tên nhân viên: cần ẩn gì?
