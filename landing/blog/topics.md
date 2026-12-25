@@ -40,7 +40,7 @@ Real questions people search, in the order they will be written. `[ ]` to write,
 - [-] Dán đoạn chat Zalo với khách vào AI để tóm tắt: cần xóa những gì? — trùng `shop-online-dung-ai-tra-loi-tin-nhan-khach`, `dung-ai-tra-loi-khieu-nai-khach-hang` và `dung-ai-tom-tat-bien-ban-hop-khong-lo-ten`
 - [x] Nhờ AI dịch tài liệu có thông tin cá nhân sang tiếng Anh thế nào cho an toàn? — `nho-ai-dich-tai-lieu-thong-tin-ca-nhan-tieng-anh`
 - [x] Dùng AI lọc hồ sơ ứng viên mà không lộ thông tin người nộp đơn — `dung-ai-loc-ho-so-ung-vien-khong-lo-thong-tin`
-- [ ] Gửi file PDF scan cho AI đọc: rủi ro và cách che thông tin trước
+- [x] Gửi file PDF scan cho AI đọc: rủi ro và cách che thông tin trước — `gui-file-pdf-scan-cho-ai-doc-can-che-gi`
 - [ ] Nhờ AI viết báo cáo công nợ khách hàng mà không lộ tên khách
 - [ ] Dùng AI viết thông báo nội bộ có tên nhân viên: cần ẩn gì?
 - [ ] Nhờ AI kiểm tra lỗi chính tả văn bản có thông tin khách hàng có an toàn không?
