@@ -41,7 +41,7 @@ Real questions people search, in the order they will be written. `[ ]` to write,
 - [x] Nhờ AI dịch tài liệu có thông tin cá nhân sang tiếng Anh thế nào cho an toàn? — `nho-ai-dich-tai-lieu-thong-tin-ca-nhan-tieng-anh`
 - [x] Dùng AI lọc hồ sơ ứng viên mà không lộ thông tin người nộp đơn — `dung-ai-loc-ho-so-ung-vien-khong-lo-thong-tin`
 - [x] Gửi file PDF scan cho AI đọc: rủi ro và cách che thông tin trước — `gui-file-pdf-scan-cho-ai-doc-can-che-gi`
-- [ ] Nhờ AI viết báo cáo công nợ khách hàng mà không lộ tên khách
+- [x] Nhờ AI viết báo cáo công nợ khách hàng mà không lộ tên khách — `nho-ai-viet-bao-cao-cong-no-khong-lo-ten-khach`
 - [ ] Dùng AI viết thông báo nội bộ có tên nhân viên: cần ẩn gì?
 - [ ] Nhờ AI kiểm tra lỗi chính tả văn bản có thông tin khách hàng có an toàn không?
 - [ ] Gửi sao kê ngân hàng cho AI phân tích chi tiêu: nên che những gì?
