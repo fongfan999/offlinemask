@@ -2,6 +2,7 @@
 title: ChatGPT có dùng dữ liệu của tôi để huấn luyện không? Tắt ở đâu?
 description: Với tài khoản ChatGPT cá nhân, cuộc trò chuyện có thể được dùng để huấn luyện mô hình. Tắt trong Cài đặt > Data controls, và đây là những gì việc tắt không làm được.
 date: 2026-10-26
+checked: 2026-12-27
 ---
 
 Có, nếu bạn dùng tài khoản ChatGPT cá nhân và chưa đổi cài đặt: theo trang trợ giúp của OpenAI, nội dung trò chuyện có thể được dùng để cải thiện (huấn luyện) mô hình. Để tắt, vào **Settings > Data controls**, tắt mục **Improve the model for everyone** rồi bấm **Done**. Việc tắt chỉ áp dụng cho các cuộc trò chuyện mới, và không có nghĩa là OpenAI không lưu gì. Bài này chỉ đường từng bước trên máy tính và điện thoại, rồi giải thích những gì cài đặt này không làm thay bạn.
