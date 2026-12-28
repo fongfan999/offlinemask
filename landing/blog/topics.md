@@ -42,7 +42,7 @@ Real questions people search, in the order they will be written. `[ ]` to write,
 - [x] Dùng AI lọc hồ sơ ứng viên mà không lộ thông tin người nộp đơn — `dung-ai-loc-ho-so-ung-vien-khong-lo-thong-tin`
 - [x] Gửi file PDF scan cho AI đọc: rủi ro và cách che thông tin trước — `gui-file-pdf-scan-cho-ai-doc-can-che-gi`
 - [x] Nhờ AI viết báo cáo công nợ khách hàng mà không lộ tên khách — `nho-ai-viet-bao-cao-cong-no-khong-lo-ten-khach`
-- [ ] Dùng AI viết thông báo nội bộ có tên nhân viên: cần ẩn gì?
+- [x] Dùng AI viết thông báo nội bộ có tên nhân viên: cần ẩn gì? — `dung-ai-viet-thong-bao-noi-bo-co-ten-nhan-vien`
 - [ ] Nhờ AI kiểm tra lỗi chính tả văn bản có thông tin khách hàng có an toàn không?
 - [ ] Gửi sao kê ngân hàng cho AI phân tích chi tiêu: nên che những gì?
 - [ ] Dùng AI soạn đơn từ, giấy ủy quyền mà không lộ CCCD người ủy quyền
@@ -52,3 +52,8 @@ Real questions people search, in the order they will be written. `[ ]` to write,
 - [ ] Dùng AI soạn báo giá, hồ sơ dự thầu có thông tin khách hàng: cần ẩn gì?
 - [ ] Nhờ AI viết lại nhận xét, phản hồi của khách để đăng lên trang web mà không lộ danh tính
 - [ ] Dùng AI hỗ trợ quản lý chung cư, tòa nhà: danh sách cư dân nên xử lý thế nào trước khi gửi?
+- [ ] Dùng AI viết mô tả công việc, tin tuyển dụng từ hồ sơ nhân viên cũ: cần bỏ gì?
+- [ ] Nhờ AI soạn đơn khiếu nại, đơn tố cáo có thông tin cá nhân: nên ẩn gì trước khi gửi?
+- [ ] Dùng AI phân tích file xuất từ phần mềm bán hàng (POS) mà không lộ khách hàng
+- [ ] Nhờ AI soạn kế hoạch chăm sóc khách hàng VIP từ dữ liệu CRM mà không lộ danh tính
+- [ ] Dùng AI viết báo cáo sự cố, biên bản tai nạn lao động mà không lộ thông tin người liên quan
