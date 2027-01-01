@@ -44,7 +44,7 @@ Real questions people search, in the order they will be written. `[ ]` to write,
 - [x] Nhờ AI viết báo cáo công nợ khách hàng mà không lộ tên khách — `nho-ai-viet-bao-cao-cong-no-khong-lo-ten-khach`
 - [x] Dùng AI viết thông báo nội bộ có tên nhân viên: cần ẩn gì? — `dung-ai-viet-thong-bao-noi-bo-co-ten-nhan-vien`
 - [x] Nhờ AI kiểm tra lỗi chính tả văn bản có thông tin khách hàng có an toàn không? — `ai-kiem-tra-loi-chinh-ta-thong-tin-khach`
-- [ ] Gửi sao kê ngân hàng cho AI phân tích chi tiêu: nên che những gì?
+- [x] Gửi sao kê ngân hàng cho AI phân tích chi tiêu: nên che những gì? — `gui-sao-ke-ngan-hang-cho-ai-phan-tich-chi-tieu`
 - [ ] Dùng AI soạn đơn từ, giấy ủy quyền mà không lộ CCCD người ủy quyền
 - [ ] Nhờ AI phân tích danh sách khách hàng trong file CSV mà không lộ số điện thoại
 - [ ] Dùng AI viết thư giới thiệu, thư xác nhận cho nhân viên mà không lộ thông tin cá nhân
